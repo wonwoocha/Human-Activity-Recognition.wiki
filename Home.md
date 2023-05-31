@@ -1,7 +1,7 @@
 Welcome to the Human-Activity-Recognition wiki!
 
 [Selected Topic & Repository]
-- Topic Introduction -             
+## - Topic Introduction -             
 “Human Activity Recognition”
 Human Activity Recognition is the problem of classifying sequences of accelerometer data recorded by specialized harness or smart phones into known well-defined movements.
 
@@ -9,7 +9,7 @@ Classical approaches to the problem involve hand crafting features from the time
 
 Recently, deep learning methods such as recurrent neural networks like as LSTMs and variations that make use of one-dimensional convolutional neural networks or CNNs have been shown to provide state-of-the-art results on challenging activity recognition tasks with little or no data feature engineering, instead using feature learning on raw data.
 
-- Dataset Description -               
+## - Dataset Description -               
 [Human Activity Recognition Using Smartphones Data Set, UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets/human+activity+recognition+using+smartphones)
 
 The data was collected from 30 subjects aged between 19 and 48 years old performing one of six standard activities while wearing a waist-mounted smartphone that recorded the movement data. Video was recorded of each subject performing the activities and the movement data was labeled manually from these videos.
